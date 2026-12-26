@@ -1,1 +1,22 @@
+manifestVersion: 1
+id: domushub-domus
+name: Domus
+category: automation
+version: "1.0.0"
+tagline: La dashboard della tua famiglia in italiano
+description: >-
+  Domus è il centro di controllo domestico completamente in italiano:
+  gestione membri e presenze, bacheca, meteo locale, calendario condiviso,
+  faccende a turno, lista della spesa intelligente, spese familiari con
+  calcolo saldi e export CSV, ricette, scadenze, note, file condivisi,
+  QR Code Wi-Fi, accorcia-link interno e cestino a 7 giorni.
+developer: TuoNome
+website: https://github.com/tuo-utente/domus
+repo: https://github.com/tuo-utente/domus
+support: https://github.com/tuo-utente/domus/issues
+port: 8080
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
 
